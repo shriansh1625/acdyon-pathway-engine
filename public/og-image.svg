@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0F"/>
+  <circle cx="600" cy="280" r="200" fill="#6366F1" opacity="0.08"/>
+  <text x="600" y="260" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="64" font-weight="700">PathwayEngine</text>
+  <text x="600" y="330" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="28">Discover Your Academic Pathway</text>
+  <path d="M300 480 C450 380, 550 420, 600 460 C650 500, 750 420, 900 480" stroke="#6366F1" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="300" cy="480" r="12" fill="#94A3B8"/>
+  <circle cx="900" cy="480" r="16" fill="#6366F1"/>
+</svg>
